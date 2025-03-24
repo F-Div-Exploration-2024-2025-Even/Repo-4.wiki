@@ -1,5 +1,16 @@
-1.Kusumitha R Ronad     636
-2.Soumya                658
-3.Vijayalakshmi         626
-4.Rohit                 662
-5.Shashank              637
+# Team Information
+
+*Team Members for F-DW Exploration 2024-2025 (Even Semester):*
+
+---
+
+| S.No | Name                     | USN   | 
+|------|--------------------------|-------|
+| 1    | Kusumitha R Ronad        | 636   | 
+| 2    | Soumya                   | 658   | 
+| 3    | Vijayalakshmi            | 626   | 
+| 4    | Rohit R B                | 662   | 
+| 5    | Shashank                 | 637   | 
+
+---
+
