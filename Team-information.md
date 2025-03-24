@@ -1,6 +1,6 @@
-# Team Information
+# Team 4 Information
 
-*Team Members for F-DW Exploration 2024-2025 (Even Semester):*
+*Team 4 Members for F-DW Exploration 2024-2025 (Even Semester):*
 
 ---
 
