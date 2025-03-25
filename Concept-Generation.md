@@ -29,7 +29,7 @@ Function clustering groups related functions, helping to simplify complex system
 ###4.Morphological chart
 ![image](https://github.com/user-attachments/assets/ea12eed6-849d-47ef-8571-8a9ba5429562)
 
-####5. Concept generation
+#5. Concept generation
 ![image](https://github.com/user-attachments/assets/ddd76d78-14b1-41aa-9dc6-f43b0101bc86)
 
 #####6. Concept designs
