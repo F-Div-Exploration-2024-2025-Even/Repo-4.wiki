@@ -1,5 +1,5 @@
 - [Home](Home)
 - [Team information](Team-information)
 - [ED Work sheet](ED-Work-sheet)
-- [1.Problem definition](1.Problem-definition)
+- [Problem definition](Problem-definition)
 - [Concept Generation](Concept-Generation)
