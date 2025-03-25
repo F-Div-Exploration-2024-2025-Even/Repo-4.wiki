@@ -1,6 +1,4 @@
-# Concept Generation  
-
-This page presents key diagrams and visual representations to support the concept generation process. Each diagram helps in understanding design decisions from multiple perspectives.  
+  This page presents key diagrams and visual representations to support the concept generation process. Each diagram helps in understanding design decisions from multiple perspectives.  
 
 ---
 
@@ -16,15 +14,15 @@ The diagram below highlights the viewpoints of both users and designers, enablin
 
 The function tree provides a hierarchical view of functions and sub-functions, illustrating how each component contributes to the overall design objective:  
 
-![Function Tree Diagram](https://github.com/user-attachments/assets/0f99e282-41d2-499a-9f7c-9c26e2c4239f)  
+![Function Tree Diagram](https://github.com/user-attachments/assets/7e78c408-cf3f-4b57-a2ed-a7ca059e844c)
+
 
 ---
 
 ## 3. Function Clustering  
-
 Function clustering groups related functions, helping to simplify complex systems and aiding in efficient design planning:  
 
-![Function Clustering](https://github.com/user-attachments/assets/adac8c15-dd53-41bb-b412-ac90dba4d012)  
+![Function Clustering](https://github.com/user-attachments/assets/6c1996db-95c4-4167-9855-1be1a430ddf2)
 
 ---
 
