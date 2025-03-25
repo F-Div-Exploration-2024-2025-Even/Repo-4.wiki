@@ -20,8 +20,8 @@
 | 17|Should the machine have battery life indicator?|YES| Function|
 | 18|What should be the emergency step?|Emergency stop button| Function |
 
-## Need statement
-# Considering only Objectives
+# Need statement
+## Considering only Objectives
   Design a semi-automated bowling machine which is light, portable, simple, movable and user-friendly. The machine should run on battery ,should have automatic ball feeding system.
 
 ## Considering only Objectives and Constraints
