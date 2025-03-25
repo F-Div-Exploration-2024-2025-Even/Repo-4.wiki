@@ -1,4 +1,4 @@
-# 1.1 Questions and answers
+# 1.Questions and answers
 | Sl. No|      Questions          |     Answers            |     Objective/Constraint/Function |
 |-------|-------------------------|------------------------|-----------------------------------|
 | 1     | What purpose should the cricketing machine serve?| Bowling Machine| Objective|
