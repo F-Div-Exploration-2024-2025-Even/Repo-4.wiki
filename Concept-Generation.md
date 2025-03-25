@@ -26,12 +26,18 @@ Function clustering groups related functions, helping to simplify complex system
 
 ---
 
-## Conclusion  
+###4.Morphological chart
+![image](https://github.com/user-attachments/assets/ea12eed6-849d-47ef-8571-8a9ba5429562)
 
-> - *User and Designer Perspectives*: Identify key user and designer expectations.  
-> - *Function Tree*: Visualize the functional hierarchy.  
-> - *Function Clustering*: Organize functions to streamline development.  
+####5. Concept generation
+![image](https://github.com/user-attachments/assets/ddd76d78-14b1-41aa-9dc6-f43b0101bc86)
 
----
+#####6. Concept designs
+![image](https://github.com/user-attachments/assets/f66c7d8b-0bfe-4c93-aa54-0ec502bad009)
+
+![image](https://github.com/user-attachments/assets/5c07689f-747b-42a1-a87c-6de9c8ce78f8)
+
+
+
 
 
